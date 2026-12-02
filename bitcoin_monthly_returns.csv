@@ -195,3 +195,4 @@ year,month,month_name,open_usd,high_usd,low_usd,close_usd,return_pct,source_url
 2026,8,August,62826.69,81478.87,62216.81,78571.17,25.06,https://maketo.com/bitcoin/historical-returns/2026
 2026,9,September,78571.18,87397,74913.43,83564.7,6.36,https://maketo.com/bitcoin/historical-returns/2026
 2026,10,October,83564.7,87229,76172.75,77437,-7.33,https://maketo.com/bitcoin/historical-returns/2026
+2026,11,November,77437.1,81179.6,55111,59539.5,-23.11,https://maketo.com/bitcoin/historical-returns/2026

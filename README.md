@@ -2,15 +2,15 @@
 
 Bitcoin daily prices since July 2010 and returns by month and year, from Maketo's daily price record.
 
-**This copy ends on 31 Oct 2026.** Today's price and this month's return are on the live page:
+**This copy ends on 30 Nov 2026.** Today's price and this month's return are on the live page:
 **[Bitcoin Historical Returns by Month and Year](https://maketo.com/bitcoin/historical-returns)** at maketo.com, updated every day.
 
 ## Files
 
 | File | Rows | What each row is |
 |---|---|---|
-| `bitcoin_daily_prices.csv` | 5,951 | One UTC day: open, high, low and close in US dollars, and the change from the day before. |
-| `bitcoin_monthly_returns.csv` | 196 | One calendar month: open, high, low, close and the month's return. |
+| `bitcoin_daily_prices.csv` | 5,981 | One UTC day: open, high, low and close in US dollars, and the change from the day before. |
+| `bitcoin_monthly_returns.csv` | 197 | One calendar month: open, high, low, close and the month's return. |
 | `bitcoin_yearly_returns.csv` | 17 | One calendar year: first open, last close and the year's return. |
 
 Every row has a `source_url`: the Maketo page that shows the same numbers, with the latest days added.
