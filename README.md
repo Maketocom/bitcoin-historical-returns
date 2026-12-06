@@ -25,15 +25,25 @@ Every row has a `source_url`: the Maketo page that shows the same numbers, with 
 
 ## How it is made
 
-The prices come from Maketo's daily price record, which starts on 17 Jul 2010.
-Maketo lists the markets behind the record at [maketo.com/sources](https://maketo.com/sources) and explains its method at
-[maketo.com/methodology](https://maketo.com/methodology). Before each copy is published, every monthly and yearly return is
-checked against the numbers on the live page.
+Every day is Maketo's own figure, worked out from exchange prices: the middle (median) price of the
+exchanges trading that day, leaving out any exchange more than 2% away from the others.
+
+- From 1 January 2020: Binance, Coinbase, Bitstamp and OKX, with Kraken added from June 2026.
+- 2010 to 2019: the exchanges of that time, from their public trade records and daily prices:
+  Mt. Gox (until it halted withdrawals in February 2014), TradeHill, BTC-e, Bitstamp, Bitfinex,
+  Coinbase, Binance and OKX. Until mid-2011 Mt. Gox was the only large exchange, so those days are its
+  prices alone. When fewer than three exchanges agree within 2%, the middle of all of them is used; on
+  days with only two exchanges, the busier one.
+
+Early exchanges often disagreed by several percent, so a day's price before 2015 can differ from other
+published histories. Before each copy is published, every monthly and yearly return is checked against
+the numbers on the live page. The method is also explained at [maketo.com/methodology](https://maketo.com/methodology).
 
 ## Licence and credit
 
 CC BY 4.0 ([https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)). You may copy, share and build on this data, including for commercial use,
-as long as you credit Maketo with a link. Suggested credit:
+as long as you credit Maketo with a link. A single price is a fact that nobody owns; the licence covers
+Maketo's record as a whole. Suggested credit:
 
 > Source: Maketo, Bitcoin Historical Returns by Month and Year, https://maketo.com/bitcoin/historical-returns
 
