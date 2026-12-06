@@ -28,12 +28,11 @@ Every row has a `source_url`: the Maketo page that shows the same numbers, with 
 Every day is Maketo's own figure, worked out from exchange prices: the middle (median) price of the
 exchanges trading that day, leaving out any exchange more than 2% away from the others.
 
-- From 1 January 2020: Binance, Coinbase, Bitstamp and OKX, with Kraken added from June 2026.
-- 2010 to 2019: the exchanges of that time, from their public trade records and daily prices:
-  Mt. Gox (until it halted withdrawals in February 2014), TradeHill, BTC-e, Bitstamp, Bitfinex,
-  Coinbase, Binance and OKX. Until mid-2011 Mt. Gox was the only large exchange, so those days are its
-  prices alone. When fewer than three exchanges agree within 2%, the middle of all of them is used; on
-  days with only two exchanges, the busier one.
+- From 1 January 2020: several large exchanges, the same way every day.
+- 2010 to 2019: the exchanges of that time, from their public trade records and daily prices. In the
+  first year only one large exchange traded, so those days are its prices alone. When fewer than three
+  exchanges agree within 2%, the middle of all of them is used; on days with only two exchanges, the
+  busier one.
 
 Early exchanges often disagreed by several percent, so a day's price before 2015 can differ from other
 published histories. Before each copy is published, every monthly and yearly return is checked against
